@@ -1,0 +1,62 @@
+/* Soft pastel background */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+}
+
+/* Main container */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Subtle animated logo */
+.App-logo {
+  height: 80px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.App-logo:hover {
+  transform: scale(1.08);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: float 6s ease-in-out infinite;
+  }
+}
+
+/* Soft header style */
+.App-header {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  color: #333;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Elegant link style */
+.App-link {
+  color: #7c3aed;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.App-link:hover {
+  color: #a855f7;
+}
+
+/* Floating animation instead of spinning */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
